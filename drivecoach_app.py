@@ -12,8 +12,8 @@ from openai import OpenAI
 # --- Page Config ---
 st.set_page_config(layout="wide", page_title="🚗 DriveCoach Unified App")
 st.title("🚗 DriveCoach: All-in-One Performance Debrief")
-
-# --- Helper Functions ---
+dw
+# --- Helper Functions ---d
 def save_uploaded_file(uploaded_file, filename):
     with open(filename, "wb") as f:
         f.write(uploaded_file.read())
@@ -157,3 +157,4 @@ if api_key:
             st.error(f"Error communicating with OpenAI: {e}")
 else:
     st.info("🔑 Enter your OpenAI API key above to chat with your AI Coach.")
+
